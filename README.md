@@ -49,7 +49,7 @@ Due to GitHub's file size limits, the large dataset and model checkpoints requir
 You can access and download all necessary files here:
 [(https://doi.org/10.5281/zenodo.20069587)](https://doi.org/10.5281/zenodo.20069587)
 
-1. Visit the Zenodo link above and download the required files (e.g., `dataset.zip` and `checkpoints.zip`).
+1. Visit the Zenodo link above and download the required files (e.g., `dataset.zip` and `checkpoints.zip`, due to the storage limitations, `dataset.zip` is hosted on [(Hugging Face)](https://huggingface.co/datasets/JosieFanXU/AbLWR/blob/main/dataset.zip)).
 2. Extract the downloaded `.zip` files.
 3. Place the extracted folders directly into the root directory of this project.
 
